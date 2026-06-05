@@ -1,0 +1,4 @@
+interface:
+  display_name: "CutCLI"
+  short_description: "Convert lessons into narrated videos."
+  default_prompt: "Use cutcli to convert this PPT or PDF lesson into a narrated teaching video."
